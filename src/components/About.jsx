@@ -7,7 +7,7 @@ function About() {
 
       <div className="about-image">
         <img
-          src="https:/images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200"
+          src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200"
           alt="Beautiful mountain landscape"
         />
 
