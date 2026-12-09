@@ -1,0 +1,160 @@
+
+/* NAVBAR */
+
+.navbar {
+  width: 100%;
+  padding: 25px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  background: transparent;
+}
+
+/* LOGO */
+
+.nav-logo {
+  font-size: 27px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: #f5f0e5;
+  cursor: pointer;
+}
+
+.nav-logo span {
+  color: #b5c4a8;
+}
+
+/* NAVIGATION LINKS */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 38px;
+}
+
+.nav-links a {
+  color: #f5f0e5;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+/* UNDERLINE ANIMATION */
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background: #b5c4a8;
+  left: 0;
+  bottom: -7px;
+  transition: width 0.35s ease;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.nav-links a:hover {
+  color: #b5c4a8;
+}
+
+/* EXPLORE BUTTON */
+
+.nav-btn {
+  text-decoration: none;
+  color: #263d2e;
+  background: #dce4d5;
+  padding: 13px 23px;
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.35s ease;
+}
+
+.nav-btn span {
+  margin-left: 8px;
+}
+
+.nav-btn:hover {
+  background: #f5f0e5;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* MENU BUTTON */
+
+.menu-btn {
+  display: none;
+  background: transparent;
+  border: none;
+  color: #f5f0e5;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* TABLET & MOBILE */
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 22px 5%;
+  }
+
+  .nav-logo {
+    font-size: 22px;
+  }
+
+  .menu-btn {
+    display: block;
+    z-index: 101;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 75px;
+    right: 5%;
+    width: 90%;
+    padding: 30px;
+    background: #263d2e;
+    border: 1px solid rgba(220, 228, 213, 0.2);
+    border-radius: 18px;
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+  }
+
+  .nav-links.active {
+    display: flex;
+    animation: menuReveal 0.35s ease;
+  }
+
+  .nav-links a {
+    font-size: 15px;
+  }
+
+  .nav-btn {
+    display: none;
+  }
+}
+
+/* MENU ANIMATION */
+
+@keyframes menuReveal {
+  from {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
